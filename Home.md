@@ -7,5 +7,5 @@ Global routing is the process in VLSI design which takes the input of the netlis
 
 ## Version
 
-* [version 1.0](Version1)  
-* [version 2.0](Version2)
+* [version 1.0](Version 1.0)  
+* [version 2.0](Version 2.0)
