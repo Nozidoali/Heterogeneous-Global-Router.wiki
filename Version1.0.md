@@ -2,6 +2,13 @@
 
 > Pushed Feb 28th
 
+#### Performance
+| Benchmarks |    TWL     |    TOF     |RUNTIME(usr)|RUNTIME(sys)|RUNTIME(tot)|
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| adaptec1   | 5461421    | 1657741    |  1.06 s    |   1.93 s   |   2.99 s   |
+| adaptec2   | 5169015    | 466521     |  1.19 s    |   2.08 s   |   3.28 s   |
+| adaptec3   | 14946703   | 3143019    |  2.21 s    |   3.89 s   |   6.11 s   |
+
 #### Description
 
 1. Implemented basic function
